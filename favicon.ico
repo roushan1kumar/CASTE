@@ -1,0 +1,5 @@
+from fastapi.responses import FileResponse
+
+@app.get("/favicon.ico")
+def favicon():
+    return FileResponse("favicon.ico")
